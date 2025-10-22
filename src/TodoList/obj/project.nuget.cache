@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Z2yZjN2N4UU=",
+  "dgSpecHash": "G+uuyqZ58rY=",
   "success": true,
-  "projectFilePath": "/Users/amen/TodoList/TodoList.csproj",
+  "projectFilePath": "/Users/amen/road-to-csharp/src/TodoList/TodoList.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/amen/TodoList/TodoList.csproj",
+      "projectUniqueName": "/Users/amen/road-to-csharp/src/TodoList/TodoList.csproj",
       "projectName": "TodoList",
-      "projectPath": "/Users/amen/TodoList/TodoList.csproj",
+      "projectPath": "/Users/amen/road-to-csharp/src/TodoList/TodoList.csproj",
       "packagesPath": "/Users/amen/.nuget/packages/",
-      "outputPath": "/Users/amen/TodoList/obj/",
+      "outputPath": "/Users/amen/road-to-csharp/src/TodoList/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/amen/.nuget/NuGet/NuGet.Config"
